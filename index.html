@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>সরকারি চাকরির বিজ্ঞপ্তি পোর্টাল — লাইভ অটো-আপডেট ড্যাশবোর্ড</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #0f4c81;
+      --primary-hover: #0a355c;
+      --border: #dbe3ee;
+      --ok-bg: #dcfce7;
+      --ok-text: #166534;
+      --warn-bg: #fef3c7;
+      --warn-text: #92400e;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Bengali", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0b3963, #1762a3);
+      color: #fff;
+      padding: 24px 16px;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 1.55rem;
+    }
+
+    header p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 0.94rem;
+    }
+
+    .status-strip {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 18px 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.92rem;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    input, select {
+      padding: 8px 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 7px;
+      font-size: 0.9rem;
+      background: #fff;
+    }
+
+    .portal-section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+
+    .portal-header {
+      padding: 14px 16px;
+      background: #f8fafc;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .portal-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .portal-name {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #0b3963;
+    }
+
+    .badge {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .badge-cat { background: #e0ecfa; color: #0f4c81; }
+    .badge-ok { background: var(--ok-bg); color: var(--ok-text); }
+    .badge-warn { background: var(--warn-bg); color: var(--warn-text); }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--primary);
+      color: #fff;
+      padding: 7px 12px;
+      border-radius: 7px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .btn:hover { background: var(--primary-hover); }
+
+    .notice-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .notice-item {
+      padding: 11px 16px;
+      border-bottom: 1px solid #eef2f6;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .notice-item:last-child { border-bottom: none; }
+
+    .notice-link {
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.93rem;
+    }
+
+    .notice-link:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .pdf-tag {
+      background: #fee2e2;
+      color: #991b1b;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    .empty-msg {
+      padding: 14px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+      padding: 24px 16px 36px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>সরকারি চাকরির বিজ্ঞপ্তি পোর্টাল (লাইভ অটো-আপডেট)</h1>
+      <p>পশ্চিমবঙ্গ ও কেন্দ্রীয় সরকারের ১২টি প্রধান রিক্রুটমেন্ট পোর্টালের স্বয়ংক্রিয় নোটিশ ড্যাশবোর্ড</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="status-strip">
+      <div class="stats">
+        <span>সর্বশেষ আপডেট: <strong id="lastUpdated">লোড হচ্ছে...</strong></span>
+        <span>সংগৃহীত নোটিশ: <strong id="totalNotices">০</strong></span>
+      </div>
+      <div class="controls">
+        <input type="search" id="searchBox" placeholder="বিজ্ঞপ্তি বা বোর্ড খুঁজুন..." style="width:220px;" />
+        <select id="catFilter" style="width:165px;">
+          <option value="all">সব বিভাগ (১২টি)</option>
+          <option value="WB">পশ্চিমবঙ্গ রাজ্য</option>
+          <option value="Central">কেন্দ্রীয় ও ব্যাংক</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="portalContainer"></div>
+  </main>
+
+  <footer>
+    স্বয়ংক্রিয়ভাবে প্রতিদিন আপডেট হয়। আবেদন করার আগে সর্বদা মূল অফিশিয়াল বিজ্ঞপ্তি যাচাই করুন।
+  </footer>
+
+  <script>
+    let DATA = { last_updated: "", total_notices: 0, portals: [] };
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function render() {
+      const container = document.getElementById("portalContainer");
+      const query = document.getElementById("searchBox").value.trim().toLowerCase();
+      const cat = document.getElementById("catFilter").value;
+
+      document.getElementById("lastUpdated").textContent = DATA.last_updated || "অজানা";
+      document.getElementById("totalNotices").textContent = `${DATA.total_notices || 0}টি`;
+
+      const portals = (DATA.portals || []).filter(p => cat === "all" || p.cat === cat);
+      container.innerHTML = "";
+
+      portals.forEach(p => {
+        const filteredNotices = (p.notices || []).filter(n =>
+          !query ||
+          n.title.toLowerCase().includes(query) ||
+          p.name.toLowerCase().includes(query)
+        );
+
+        if (query && filteredNotices.length === 0 && !p.name.toLowerCase().includes(query)) {
+          return;
+        }
+
+        const hasItems = filteredNotices.length > 0;
+        const statusBadge = hasItems
+          ? `<span class="badge badge-ok">${filteredNotices.length}টি নোটিশ</span>`
+          : `<span class="badge badge-warn">সরাসরি পোর্টাল দেখুন</span>`;
+
+        const sec = document.createElement("section");
+        sec.className = "portal-section";
+
+        let bodyHtml = "";
+        if (hasItems) {
+          bodyHtml = `<ul class="notice-list">` + filteredNotices.map(n => `
+            <li class="notice-item">
+              <a class="notice-link" href="${escapeHtml(n.link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(n.title)}</a>
+              ${n.is_pdf ? `<span class="pdf-tag">PDF</span>` : ""}
+            </li>
+          `).join("") + `</ul>`;
+        } else {
+          bodyHtml = `<div class="empty-msg">এই পোর্টালে সরাসরি HTML লিঙ্ক পাওয়া যায়নি বা JavaScript লোডিং সক্রিয় রয়েছে। ডানদিকের বাটন থেকে সরাসরি অফিশিয়াল পেজ খুলুন।</div>`;
+        }
+
+        sec.innerHTML = `
+          <div class="portal-header">
+            <div class="portal-title-wrap">
+              <span class="portal-name">${escapeHtml(p.name)}</span>
+              <span class="badge badge-cat">${p.cat === "WB" ? "পশ্চিমবঙ্গ" : "কেন্দ্রীয় / ব্যাংক"}</span>
+              ${statusBadge}
+            </div>
+            <a class="btn" href="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer">অফিশিয়াল পোর্টাল খুলুন</a>
+          </div>
+          ${bodyHtml}
+        `;
+        container.appendChild(sec);
+      });
+    }
+
+    async function init() {
+      try {
+        const res = await fetch("notices.json?t=" + Date.now());
+        DATA = await res.json();
+      } catch (e) {
+        document.getElementById("lastUpdated").textContent = "notices.json লোড হয়নি";
+      }
+      render();
+    }
+
+    document.getElementById("searchBox").addEventListener("input", render);
+    document.getElementById("catFilter").addEventListener("change", render);
+
+    init();
+  </script>
+</body>
+</html>

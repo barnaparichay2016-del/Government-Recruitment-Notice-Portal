@@ -1,0 +1,19 @@
+{
+  "last_updated": "প্রথমবার GitHub Actions রান করার পর স্বয়ংক্রিয়ভাবে আপডেট হবে",
+  "total_portals": 12,
+  "total_notices": 0,
+  "portals": [
+    {"id": "wbpsc", "name": "WBPSC", "cat": "WB", "url": "https://psc.wb.gov.in/", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
+    {"id": "wbpolice", "name": "WB Police Recruitment", "cat": "WB", "url": "https://wbpolice.gov.in/wbp/common/WBP_RecruitmentNew.aspx", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
+    {"id": "wbssc_new", "name": "WBSSC (New)", "cat": "WB", "url": "https://www.westbengalssc.com/otr/recruitment/", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
+    {"id": "wbssc_old", "name": "WBSSC (Old)", "cat": "WB", "url": "https://old.westbengalssc.com/sscorg/wbssc/home/", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
+    {"id": "wbsedcl", "name": "WBSEDCL Careers", "cat": "WB", "url": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/careers.html", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
+    {"id": "wbsetcl", "name": "WBSETCL Career", "cat": "WB", "url": "https://www.wbsetcl.in/career.php", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
+    {"id": "wbhealth", "name": "WB Health", "cat": "WB", "url": "https://www.wbhealth.gov.in/", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
+    {"id": "rrb", "name": "RRB Apply Portal", "cat": "Central", "url": "https://www.rrbapply.gov.in/#/auth/landing", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
+    {"id": "ssc", "name": "SSC", "cat": "Central", "url": "https://ssc.gov.in/", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
+    {"id": "upsc", "name": "UPSC", "cat": "Central", "url": "https://www.upsc.gov.in/home/", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
+    {"id": "ibps", "name": "IBPS", "cat": "Central", "url": "https://www.ibps.in/", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
+    {"id": "sbi", "name": "SBI Careers", "cat": "Central", "url": "https://sbi.bank.in/web/careers/current-openings", "status": "pending", "note": "Waiting for first auto-sync", "notices": []}
+  ]
+}
