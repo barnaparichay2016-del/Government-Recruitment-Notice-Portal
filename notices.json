@@ -1,19 +1,481 @@
 {
-  "last_updated": "প্রথমবার GitHub Actions রান করার পর স্বয়ংক্রিয়ভাবে আপডেট হবে",
+  "last_updated": "2026-12-15 06:47 AM IST",
   "total_portals": 12,
-  "total_notices": 0,
+  "total_notices": 72,
   "portals": [
-    {"id": "wbpsc", "name": "WBPSC", "cat": "WB", "url": "https://psc.wb.gov.in/", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
-    {"id": "wbpolice", "name": "WB Police Recruitment", "cat": "WB", "url": "https://wbpolice.gov.in/wbp/common/WBP_RecruitmentNew.aspx", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
-    {"id": "wbssc_new", "name": "WBSSC (New)", "cat": "WB", "url": "https://www.westbengalssc.com/otr/recruitment/", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
-    {"id": "wbssc_old", "name": "WBSSC (Old)", "cat": "WB", "url": "https://old.westbengalssc.com/sscorg/wbssc/home/", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
-    {"id": "wbsedcl", "name": "WBSEDCL Careers", "cat": "WB", "url": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/careers.html", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
-    {"id": "wbsetcl", "name": "WBSETCL Career", "cat": "WB", "url": "https://www.wbsetcl.in/career.php", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
-    {"id": "wbhealth", "name": "WB Health", "cat": "WB", "url": "https://www.wbhealth.gov.in/", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
-    {"id": "rrb", "name": "RRB Apply Portal", "cat": "Central", "url": "https://www.rrbapply.gov.in/#/auth/landing", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
-    {"id": "ssc", "name": "SSC", "cat": "Central", "url": "https://ssc.gov.in/", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
-    {"id": "upsc", "name": "UPSC", "cat": "Central", "url": "https://www.upsc.gov.in/home/", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
-    {"id": "ibps", "name": "IBPS", "cat": "Central", "url": "https://www.ibps.in/", "status": "pending", "note": "Waiting for first auto-sync", "notices": []},
-    {"id": "sbi", "name": "SBI Careers", "cat": "Central", "url": "https://sbi.bank.in/web/careers/current-openings", "status": "pending", "note": "Waiting for first auto-sync", "notices": []}
+    {
+      "id": "wbpsc",
+      "name": "WBPSC",
+      "cat": "WB",
+      "url": "https://psc.wb.gov.in/",
+      "status": "blocked_or_error",
+      "note": "HTTPSConnectionPool(host='psc.wb.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
+      "notices": []
+    },
+    {
+      "id": "wbpolice",
+      "name": "WB Police Recruitment",
+      "cat": "WB",
+      "url": "https://wbpolice.gov.in/wbp/common/WBP_RecruitmentNew.aspx",
+      "status": "blocked_or_error",
+      "note": "HTTPSConnectionPool(host='wbpolice.gov.in', port=443): Max retries exceeded with url: /wbp/common/WBP_RecruitmentNew.aspx (Caused by Connect",
+      "notices": []
+    },
+    {
+      "id": "wbssc_new",
+      "name": "WBSSC (New)",
+      "cat": "WB",
+      "url": "https://www.westbengalssc.com/otr/recruitment/",
+      "status": "ok",
+      "note": "",
+      "notices": [
+        {
+          "title": "Result for Oral Interview and Lecture Demonstration (XI-XII)",
+          "link": "https://westbengalssc.com/resultVerif0912/search/",
+          "is_pdf": false
+        },
+        {
+          "title": "Result for Oral Interview and Lecture Demonstration (IX-X)",
+          "link": "https://westbengalssc.com/resultVerif0912/search0910/",
+          "is_pdf": false
+        },
+        {
+          "title": "Result for Preliminary Interview (Group-Clerk)",
+          "link": "https://westbengalssc.com/resultGrpC/",
+          "is_pdf": false
+        },
+        {
+          "title": "Result for Preliminary Interview (Group-D)",
+          "link": "https://westbengalssc.com/resultGrpD/",
+          "is_pdf": false
+        },
+        {
+          "title": "Notice dated 12.10.2026 regarding Publication of Revised Priliminary List of candidates for Interview for selection to the posts of Assitant Teachers icw 2nd SLST(AT), 2025 for Class Level IX-X.",
+          "link": "https://www.westbengalssc.com/otr/downloads/notice/Notice_RevisedPriliminaryList_IX-X_2ndSLSTAT2025_12_Oct_2026_merged.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Substitute vacancy for ARABIC(PG) and SOCIOLOGY(PG) for 1st Phase(Part-III) Counselling to be held on 20.04.26 as per WBBSE letter Admin/2139 Dated 17.04.26 icw 2nd SLST(AT), 2025 for Class Level XI-XII",
+          "link": "https://www.westbengalssc.com/otr/downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_17.04.2026.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Substitute vacancy for Mathematics(PG) for counselling to be held on and from 13.04.26 as per WBBSE letter Admin/2116-B Dated 30.03.26 and Admin/2137 Dated 10.04.26",
+          "link": "https://www.westbengalssc.com/otr/downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_MATHEMATICS_41_30.03.2026_10.04.2026.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Substitute vacancy for Geography(PG) for counselling to be held on and from 08.04.26 as per WBBSE letter Admin/2116-B Dated 30.03.26",
+          "link": "https://www.westbengalssc.com/otr/downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_GEOGRAPHY_2_27.03.2026_30.04.2026.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Substitute vacancy for Geography(PG) for counselling to be held on and from 08.04.26 as per WBBSE letter Admin/2132 Dated 07.04.26",
+          "link": "https://www.westbengalssc.com/otr/downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_GEOGRAPHY_30_07.04.2026.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Substitute vacancy for Geography(PG) for counselling to be held on and from 08.04.26 as per WBBSE letter Admin/2130 Dated 06.04.26",
+          "link": "https://www.westbengalssc.com/otr/downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_GEOGRAPHY_17_06.04.2026.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Substitute vacancy for History(PG) for counselling to be held on and from 06.04.26 as per WBBSE letter Admin/2130 Dated 06.04.26",
+          "link": "https://www.westbengalssc.com/otr/downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_HISTORY_06.04.2026.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Substitute vacancy for Political Science(PG) for counselling to be held on and from 01.04.26 as per WBBSE letter Admin/2116-B Dated 30.03.26",
+          "link": "https://www.westbengalssc.com/otr/downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_POLITICAL_SCIENCE_30.03.2026.pdf",
+          "is_pdf": true
+        }
+      ]
+    },
+    {
+      "id": "wbssc_old",
+      "name": "WBSSC (Old)",
+      "cat": "WB",
+      "url": "https://old.westbengalssc.com/sscorg/wbssc/home/",
+      "status": "ok",
+      "note": "",
+      "notices": [
+        {
+          "title": "Click here to view",
+          "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Revised_MeritList_1112_counselling_1P_PART1.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Click here to view",
+          "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/FINAL_VACANCY_DETAILS_1112_REVISED_1ST_PHASE_PART1_WITH_BOARD_VACANCY_CODE.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Click here to view",
+          "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_2nd_Round_Verif_Interview_Lect_Demo_2ndSLST_AT_2025_IX_X_08.12.2026.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Click here to view",
+          "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Counselling_Schedule_1st_Phase_2nd_SLST_2025_XI_XII_08.12.2026.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Click here to view",
+          "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice for XI-XII Affidavit with Specimen dt 02.12.2026.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Click here to view the Panel",
+          "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_FINAL_PANEL_SLST2_1112_REVISED.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Click here to view the Waiting List",
+          "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_WAITING_PANEL_SLST2_1112_REVISED.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Click here to view the List of Candidates found to be disqualified for Panel/ Waiting List",
+          "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_DisqualifiedList_1112_revised.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Click here to view",
+          "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/INTERVIEW_PANEL_SLST2_IX_X_LEVEL_REVISED_301126.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Click here to view the Notice",
+          "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Schedule_IX-X_2ndSLSTAT2025_27_November_2026.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Click here to view",
+          "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Vacancy_Upper79_1stSLSTAT2016_25_November2026.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Click here to view",
+          "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Memorandum_OBC_EWS_13_November_2026.pdf",
+          "is_pdf": true
+        }
+      ]
+    },
+    {
+      "id": "wbsedcl",
+      "name": "WBSEDCL Careers",
+      "cat": "WB",
+      "url": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/careers.html",
+      "status": "ok",
+      "note": "",
+      "notices": [
+        {
+          "title": "Website Notice - Revised Distribution of Vacancy w.r.t Notification No. MPP/2025/04 Dtd. 24.11.2025",
+          "link": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Website Notice - Revised Distribution of Vacancy_02_12.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Contractual Engagement to the Post of Chief Security Officer, Deputy Chief Security Officer, Security Officer, Assistant Security Officer, Security Supervisor & Special Officer (S&LP) - Notification No: RMP/2026/01.",
+          "link": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Post of Chief Security Officer, Deputy Chief Security Officer, Security Officer, Assistant Security Officer, Security Supervisor & Special Officer (S&LP)_02_12.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Application Format",
+          "link": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Application Format_02_12.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "RECRUITMENT OF DIRECTOR (GENERATION)",
+          "link": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Director(Generation) WBSEDCL Advertisement_09_06.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Notice for Go-Live of Edit Window Option w.r.t Notification No: MPP/2025/04 Dt. 24.11.2025",
+          "link": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Website Notice - Edit Window_23_11.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Notice for Go-Live of Score Card and Final Answer Key w.r.t Computer Based Test (CBT) conducted on 27.01.2026",
+          "link": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Signed Copy of Website Notice_17_11.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Notice for Go-Live of Objection Management Link w.r.t Computer Based Test conducted on 27.01.2026",
+          "link": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Notice for Go-Live of Objection Management Link w.r.t Computer Based Test conducted on 27.01.2026.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Notice for Mock Test Link for Computer Based Test under Notification No. MPP/2025/04 Dt. 24/11/2025",
+          "link": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/AA (5)_19_01.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Mock Test link for Candidates, who have opted for Nepali Language as test of Vernacular under Notification No. MPP/2025/04 DT. 24.11.2025",
+          "link": "https://cdn3.digialm.com//OnlineAssessment/index.html?32902@@M214",
+          "is_pdf": false
+        },
+        {
+          "title": "Mock Test link for Candidates, who have opted for Bengali Language as test of Vernacular under Notification No. MPP/2025/04 DT. 24.11.2025",
+          "link": "https://cdn3.digialm.com//OnlineAssessment/index.html?32902@@M213",
+          "is_pdf": false
+        },
+        {
+          "title": "Scribe related Notice for Computer Based Test under Notification No. MPP/2025/04 Dt. 24/11/2025",
+          "link": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/bb1_19_01.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Intimation regarding Date & Schedule of Computer Based Test under Notification No: MPP/2025/04 Dt. 24/11/2025.",
+          "link": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Intimation regarding Date & Schedule of Computer Based Test under Notification No MPP202504 Dt. 24112025_09_01.pdf",
+          "is_pdf": true
+        }
+      ]
+    },
+    {
+      "id": "wbsetcl",
+      "name": "WBSETCL Career",
+      "cat": "WB",
+      "url": "https://www.wbsetcl.in/career.php",
+      "status": "ok",
+      "note": "",
+      "notices": [
+        {
+          "title": "Circular/Notice",
+          "link": "https://www.wbsetcl.in/investor_cicular.php",
+          "is_pdf": false
+        },
+        {
+          "title": "Notice/Circular",
+          "link": "https://www.wbsetcl.in/open_access_notice_circular.php",
+          "is_pdf": false
+        },
+        {
+          "title": "Detailed Notification",
+          "link": "https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Click here to apply online",
+          "link": "https://cdn.digialm.com/EForms/configuredHtml/33192/102617/6NAPMxbM4AHVLXvEDl/Index.html",
+          "is_pdf": false
+        },
+        {
+          "title": "Guideline and format for Domicile Certificate",
+          "link": "https://www.wbsetcl.in/career/Domicile Certificate_format_2026_11_23.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Format for Scribe",
+          "link": "https://www.wbsetcl.in/career/WBSETCL_Recruitment_Scribe Format_2026_11_23.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Detailed Notification",
+          "link": "https://www.wbsetcl.in/career/REC_2026_03_EMPLOYMENT NOTIFICATION.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Click here for the Application Format for Chief Medical Officer",
+          "link": "https://www.wbsetcl.in/career/APPLICATION FORM_CMO_ 2026_09.06.2026.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Click here for the Application Format for the post of Special Officer (Security)",
+          "link": "https://www.wbsetcl.in/career/APPLICATION FORM_2026 SO(Security).pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Notice for extension of last date for submission of application",
+          "link": "https://www.wbsetcl.in/career/Notice for extension of last date of application.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Detailed Notification",
+          "link": "https://www.wbsetcl.in/career/REC_2026_02_EMPLOYMENT NOTIFICATION_Head IT.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Click here for Application Form",
+          "link": "https://www.wbsetcl.in/career/REC_2026_02_Application Form for Head IT.pdf",
+          "is_pdf": true
+        }
+      ]
+    },
+    {
+      "id": "wbhealth",
+      "name": "WB Health",
+      "cat": "WB",
+      "url": "https://www.wbhealth.gov.in/",
+      "status": "blocked_or_error",
+      "note": "HTTPSConnectionPool(host='www.wbhealth.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(",
+      "notices": []
+    },
+    {
+      "id": "rrb",
+      "name": "RRB Apply Portal",
+      "cat": "Central",
+      "url": "https://www.rrbapply.gov.in/#/auth/landing",
+      "status": "blocked_or_error",
+      "note": "404 Client Error: Not Found for url: https://www.rrbapply.gov.in/#/auth/landing",
+      "notices": []
+    },
+    {
+      "id": "ssc",
+      "name": "SSC",
+      "cat": "Central",
+      "url": "https://ssc.gov.in/",
+      "status": "js_or_empty",
+      "note": "JS-rendered portal or no direct HTML links found; check official link directly.",
+      "notices": []
+    },
+    {
+      "id": "upsc",
+      "name": "UPSC",
+      "cat": "Central",
+      "url": "https://www.upsc.gov.in/home/",
+      "status": "ok",
+      "note": "",
+      "notices": [
+        {
+          "title": "Apply Online",
+          "link": "https://upsconline.nic.in",
+          "is_pdf": false
+        },
+        {
+          "title": "Examination Calendar",
+          "link": "https://www.upsc.gov.in/examination-calendar/",
+          "is_pdf": false
+        },
+        {
+          "title": "Active Examinations",
+          "link": "https://www.upsc.gov.in/active-examinations/",
+          "is_pdf": false
+        },
+        {
+          "title": "Previous Exam Details",
+          "link": "https://www.upsc.gov.in/previous-exam-details/",
+          "is_pdf": false
+        },
+        {
+          "title": "Advertisements",
+          "link": "https://www.upsc.gov.in/advertisements/",
+          "is_pdf": false
+        },
+        {
+          "title": "Interview Schedules",
+          "link": "https://www.upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/interview-schedules/",
+          "is_pdf": false
+        },
+        {
+          "title": "Online Recruitment Application (ORA) open_in_new",
+          "link": "https://upsconline.nic.in/",
+          "is_pdf": false
+        },
+        {
+          "title": "Interview Schedules",
+          "link": "https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/interview-schedules/",
+          "is_pdf": false
+        },
+        {
+          "title": "Recruitment Cases kept on hold on account of Pending Litigations",
+          "link": "https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
+          "is_pdf": false
+        },
+        {
+          "title": "Schedule for Recruitment Tests and Interviews",
+          "link": "https://www.upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/",
+          "is_pdf": false
+        },
+        {
+          "title": "Result Details",
+          "link": "https://www.upsc.gov.in/recruitment-tests/result-details/",
+          "is_pdf": false
+        },
+        {
+          "title": "Recruitment Representation on Question Papers open_in_new",
+          "link": "https://upsconline.nic.in/",
+          "is_pdf": false
+        }
+      ]
+    },
+    {
+      "id": "ibps",
+      "name": "IBPS",
+      "cat": "Central",
+      "url": "https://www.ibps.in/",
+      "status": "blocked_or_error",
+      "note": "HTTPSConnectionPool(host='www.ibps.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ww",
+      "notices": []
+    },
+    {
+      "id": "sbi",
+      "name": "SBI Careers",
+      "cat": "Central",
+      "url": "https://sbi.bank.in/web/careers/current-openings",
+      "status": "ok",
+      "note": "",
+      "notices": [
+        {
+          "title": "Recruitment Results",
+          "link": "https://sbi.bank.in/web/careers/recruitment-results",
+          "is_pdf": false
+        },
+        {
+          "title": "Recruitment Results & Archive",
+          "link": "https://sbi.bank.in/web/careers/recruitment-results-archive",
+          "is_pdf": false
+        },
+        {
+          "title": "APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+          "link": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-33/apply",
+          "is_pdf": false
+        },
+        {
+          "title": "APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+          "link": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-35/apply",
+          "is_pdf": false
+        },
+        {
+          "title": "CTC NEGOTIATION FORM",
+          "link": "https://sbi.bank.in/documents/77530/57941334/CTC+Negotiation.pdf/b025ad8d-2c29-601f-5a49-874af43b18ec?t=1796885085470",
+          "is_pdf": true
+        },
+        {
+          "title": "Hindi / (521 KB)",
+          "link": "https://sbi.bank.in/documents/77530/57941334/01122026_SBI+-+CRPD-SCO-2026-27_32+-+Hindi.pdf/e230c462-5474-b42d-c889-24925a105b9c?t=1796104744849",
+          "is_pdf": true
+        },
+        {
+          "title": "English (864 KB)",
+          "link": "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
+          "is_pdf": true
+        },
+        {
+          "title": "APPLY ONLINE (30.11.2026 TO 20.12.2026)",
+          "link": "https://ibpsreg.ibps.in/sbirajmoct26/",
+          "is_pdf": false
+        },
+        {
+          "title": "APPLY ONLINE (20.11.2026 TO 10.12.2026)",
+          "link": "https://ibpsreg.ibps.in/sbifteoct26/",
+          "is_pdf": false
+        },
+        {
+          "title": "APPLY ONLINE (19.11.2026 TO 03.12.2026)",
+          "link": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-36/apply",
+          "is_pdf": false
+        },
+        {
+          "title": "CTC NEGOTIATION FORM",
+          "link": "https://sbi.bank.in/documents/77530/57941334/19112026_CTC+Negotiation+Form_SCO-36.pdf/949b09fd-62d8-28ec-e4ac-d3e3f1d64b44?t=1795069021096",
+          "is_pdf": true
+        },
+        {
+          "title": "Hindi (482 KB)",
+          "link": "https://sbi.bank.in/documents/77530/57941334/HN+FIRE+SBI+-+CRPD-SCO-2026-27_29+-+Hindi.pdf/a2c40cd3-10f7-bd2b-c63b-60dfa80be788?t=1795419039741",
+          "is_pdf": true
+        }
+      ]
+    }
   ]
 }
