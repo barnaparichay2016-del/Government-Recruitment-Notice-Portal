@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-15 09:32 PM IST",
+  "last_updated": "2026-12-16 08:39 AM IST",
   "total_portals": 12,
-  "total_notices": 60,
+  "total_notices": 72,
   "portals": [
     {
       "id": "wbpsc",
@@ -412,9 +412,70 @@
       "name": "SBI Careers",
       "cat": "Central",
       "url": "https://sbi.bank.in/web/careers/current-openings",
-      "status": "js_or_empty",
-      "note": "JS-rendered portal or no direct HTML links found; check official link directly.",
-      "notices": []
+      "status": "ok",
+      "note": "",
+      "notices": [
+        {
+          "title": "Recruitment Results",
+          "link": "https://sbi.bank.in/web/careers/recruitment-results",
+          "is_pdf": false
+        },
+        {
+          "title": "Recruitment Results & Archive",
+          "link": "https://sbi.bank.in/web/careers/recruitment-results-archive",
+          "is_pdf": false
+        },
+        {
+          "title": "APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+          "link": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-33/apply",
+          "is_pdf": false
+        },
+        {
+          "title": "APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+          "link": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-35/apply",
+          "is_pdf": false
+        },
+        {
+          "title": "CTC NEGOTIATION FORM",
+          "link": "https://sbi.bank.in/documents/77530/57941334/CTC+Negotiation.pdf/b025ad8d-2c29-601f-5a49-874af43b18ec?t=1796885085470",
+          "is_pdf": true
+        },
+        {
+          "title": "Hindi / (521 KB)",
+          "link": "https://sbi.bank.in/documents/77530/57941334/01122026_SBI+-+CRPD-SCO-2026-27_32+-+Hindi.pdf/e230c462-5474-b42d-c889-24925a105b9c?t=1796104744849",
+          "is_pdf": true
+        },
+        {
+          "title": "English (864 KB)",
+          "link": "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
+          "is_pdf": true
+        },
+        {
+          "title": "APPLY ONLINE (30.11.2026 TO 20.12.2026)",
+          "link": "https://ibpsreg.ibps.in/sbirajmoct26/",
+          "is_pdf": false
+        },
+        {
+          "title": "APPLY ONLINE (20.11.2026 TO 10.12.2026)",
+          "link": "https://ibpsreg.ibps.in/sbifteoct26/",
+          "is_pdf": false
+        },
+        {
+          "title": "APPLY ONLINE (19.11.2026 TO 03.12.2026)",
+          "link": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-36/apply",
+          "is_pdf": false
+        },
+        {
+          "title": "CTC NEGOTIATION FORM",
+          "link": "https://sbi.bank.in/documents/77530/57941334/19112026_CTC+Negotiation+Form_SCO-36.pdf/949b09fd-62d8-28ec-e4ac-d3e3f1d64b44?t=1795069021096",
+          "is_pdf": true
+        },
+        {
+          "title": "Hindi (482 KB)",
+          "link": "https://sbi.bank.in/documents/77530/57941334/HN+FIRE+SBI+-+CRPD-SCO-2026-27_29+-+Hindi.pdf/a2c40cd3-10f7-bd2b-c63b-60dfa80be788?t=1795419039741",
+          "is_pdf": true
+        }
+      ]
     }
   ]
 }
