@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-17 08:44 PM IST",
+  "last_updated": "2026-12-18 08:45 AM IST",
   "total_portals": 12,
-  "total_notices": 84,
+  "total_notices": 72,
   "portals": [
     {
       "id": "wbpsc",
@@ -403,70 +403,9 @@
       "name": "IBPS",
       "cat": "Central",
       "url": "https://www.ibps.in/",
-      "status": "ok",
-      "note": "",
-      "notices": [
-        {
-          "title": "Result Status of Online Preliminary Examination for CRP-CSA-XVI",
-          "link": "http://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
-          "is_pdf": false
-        },
-        {
-          "title": "Online Exam Call Letter for CRP-RRBs-XV-Officer Scale-I, II & III",
-          "link": "https://www.ibps.in/index.php/rural-bank-xv/",
-          "is_pdf": false
-        },
-        {
-          "title": "Renewal of Redhat Enterprise Linux Licenses",
-          "link": "https://www.ibps.in/wp-content/uploads/Tender-for-renewal-of-RedHat-Enterprise-Linux-Server-Licenses_December-2.pdf",
-          "is_pdf": true
-        },
-        {
-          "title": "Scores of Online Main Examination for CRP-SPL-XVI",
-          "link": "https://www.ibps.in/index.php/specialist-officers-xvi/",
-          "is_pdf": false
-        },
-        {
-          "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
-          "link": "https://ibpsreg.ibps.in/crnssbloct26/",
-          "is_pdf": false
-        },
-        {
-          "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
-          "link": "https://ibpsreg.ibps.in/nseclnove26/",
-          "is_pdf": false
-        },
-        {
-          "title": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
-          "link": "https://ibpsreg.ibps.in/rcfvpjul26/",
-          "is_pdf": false
-        },
-        {
-          "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
-          "link": "https://ibpsreg.ibps.in/ippbcsenov26/",
-          "is_pdf": false
-        },
-        {
-          "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
-          "link": "https://ibpsreg.ibps.in/dpaaaesep26/",
-          "is_pdf": false
-        },
-        {
-          "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
-          "link": "https://ibpsreg.ibps.in/rbiocsgaug26/",
-          "is_pdf": false
-        },
-        {
-          "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
-          "link": "https://ibpsreg.ibps.in/sbirajmoct26/",
-          "is_pdf": false
-        },
-        {
-          "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
-          "link": "https://ibpsreg.ibps.in/iebmtmnov26/",
-          "is_pdf": false
-        }
-      ]
+      "status": "blocked_or_error",
+      "note": "HTTPSConnectionPool(host='www.ibps.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: UNEXPECTED_MESSAG",
+      "notices": []
     },
     {
       "id": "sbi",
