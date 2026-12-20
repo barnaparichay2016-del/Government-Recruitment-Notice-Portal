@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 08:28 PM IST",
+  "last_updated": "2026-12-20 08:38 AM IST",
   "total_portals": 12,
   "total_notices": 84,
   "portals": [
@@ -407,6 +407,11 @@
       "note": "",
       "notices": [
         {
+          "title": "Online Main Exam Call Letter for CRP-CSA-XVI",
+          "link": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+          "is_pdf": false
+        },
+        {
           "title": "Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I",
           "link": "https://www.ibps.in/index.php/rural-bank-xv/",
           "is_pdf": false
@@ -459,11 +464,6 @@
         {
           "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
           "link": "https://ibpsreg.ibps.in/iebmtmnov26/",
-          "is_pdf": false
-        },
-        {
-          "title": "RECRUITMENT EXAMS",
-          "link": "https://www.ibps.in/index.php/recruitment/",
           "is_pdf": false
         }
       ]
