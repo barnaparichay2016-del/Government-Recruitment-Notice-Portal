@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 08:43 PM IST",
+  "last_updated": "2026-12-21 08:48 AM IST",
   "total_portals": 12,
   "total_notices": 84,
   "portals": [
@@ -422,9 +422,9 @@
           "is_pdf": false
         },
         {
-          "title": "Online Exam Call Letter for CRP-RRBs-XV-Officer Scale-I, II & III",
-          "link": "https://www.ibps.in/index.php/rural-bank-xv/",
-          "is_pdf": false
+          "title": "Renewal of Redhat Enterprise Linux Licenses",
+          "link": "https://www.ibps.in/wp-content/uploads/Tender-for-renewal-of-RedHat-Enterprise-Linux-Server-Licenses_December-2.pdf",
+          "is_pdf": true
         },
         {
           "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
@@ -457,13 +457,13 @@
           "is_pdf": false
         },
         {
-          "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
-          "link": "https://ibpsreg.ibps.in/sbirajmoct26/",
+          "title": "RECRUITMENT EXAMS",
+          "link": "https://www.ibps.in/index.php/recruitment/",
           "is_pdf": false
         },
         {
-          "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
-          "link": "https://ibpsreg.ibps.in/iebmtmnov26/",
+          "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
+          "link": "https://www.ibps.in/index.php/services",
           "is_pdf": false
         }
       ]
