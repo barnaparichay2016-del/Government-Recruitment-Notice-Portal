@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-22 08:47 PM IST",
+  "last_updated": "2026-12-23 08:45 AM IST",
   "total_portals": 12,
-  "total_notices": 72,
+  "total_notices": 83,
   "portals": [
     {
       "id": "wbpsc",
@@ -403,9 +403,65 @@
       "name": "IBPS",
       "cat": "Central",
       "url": "https://www.ibps.in/",
-      "status": "blocked_or_error",
-      "note": "HTTPSConnectionPool(host='www.ibps.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: UNEXPECTED_MESSAG",
-      "notices": []
+      "status": "ok",
+      "note": "",
+      "notices": [
+        {
+          "title": "Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis",
+          "link": "https://www.ibps.in/index.php/careers/",
+          "is_pdf": false
+        },
+        {
+          "title": "Online Main Exam Call Letter for CRP-CSA-XVI",
+          "link": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+          "is_pdf": false
+        },
+        {
+          "title": "Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I",
+          "link": "https://www.ibps.in/index.php/rural-bank-xv/",
+          "is_pdf": false
+        },
+        {
+          "title": "Result Status of Online Preliminary Examination for CRP-CSA-XVI",
+          "link": "http://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
+          "is_pdf": false
+        },
+        {
+          "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+          "link": "https://ibpsreg.ibps.in/crnssbloct26/",
+          "is_pdf": false
+        },
+        {
+          "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+          "link": "https://ibpsreg.ibps.in/nseclnove26/",
+          "is_pdf": false
+        },
+        {
+          "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+          "link": "https://ibpsreg.ibps.in/ippbcsenov26/",
+          "is_pdf": false
+        },
+        {
+          "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+          "link": "https://ibpsreg.ibps.in/dpaaaesep26/",
+          "is_pdf": false
+        },
+        {
+          "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
+          "link": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+          "is_pdf": false
+        },
+        {
+          "title": "RECRUITMENT EXAMS",
+          "link": "https://www.ibps.in/index.php/recruitment/",
+          "is_pdf": false
+        },
+        {
+          "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
+          "link": "https://www.ibps.in/index.php/services",
+          "is_pdf": false
+        }
+      ]
     },
     {
       "id": "sbi",
@@ -424,16 +480,6 @@
           "title": "Recruitment Results & Archive",
           "link": "https://sbi.bank.in/web/careers/recruitment-results-archive",
           "is_pdf": false
-        },
-        {
-          "title": "APPLY ONLINE (22.12.2026 TO 11.01.2027)",
-          "link": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-37/apply",
-          "is_pdf": false
-        },
-        {
-          "title": "CTC NEGOTIATION FORM",
-          "link": "https://sbi.bank.in/documents/77530/57941334/26122026_CTC+Negotiation+Form.pdf/eea91f4b-a860-f4e2-c168-505116eebae3?t=1797933954383",
-          "is_pdf": true
         },
         {
           "title": "APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
@@ -474,6 +520,16 @@
           "title": "APPLY ONLINE (19.11.2026 TO 03.12.2026)",
           "link": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-36/apply",
           "is_pdf": false
+        },
+        {
+          "title": "CTC NEGOTIATION FORM",
+          "link": "https://sbi.bank.in/documents/77530/57941334/19112026_CTC+Negotiation+Form_SCO-36.pdf/949b09fd-62d8-28ec-e4ac-d3e3f1d64b44?t=1795069021096",
+          "is_pdf": true
+        },
+        {
+          "title": "INTERVIEW SCHEDULE",
+          "link": "https://sbi.bank.in/documents/77530/57941334/16122026_SCO_36_INT_SCH_.pdf/a03fcc9c-d57e-5e34-5a85-afda9ef8d5b7?t=1797425071326",
+          "is_pdf": true
         }
       ]
     }
