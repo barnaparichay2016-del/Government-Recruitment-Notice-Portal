@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-25 08:40 PM IST",
+  "last_updated": "2026-12-26 08:43 AM IST",
   "total_portals": 12,
-  "total_notices": 84,
+  "total_notices": 72,
   "portals": [
     {
       "id": "wbpsc",
@@ -403,70 +403,9 @@
       "name": "IBPS",
       "cat": "Central",
       "url": "https://www.ibps.in/",
-      "status": "ok",
-      "note": "",
-      "notices": [
-        {
-          "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
-          "link": "https://www.ibps.in/index.php/management-trainees-xvi/",
-          "is_pdf": false
-        },
-        {
-          "title": "Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
-          "link": "https://www.ibps.in/index.php/specialist-officers-xvi/",
-          "is_pdf": false
-        },
-        {
-          "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
-          "link": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
-          "is_pdf": true
-        },
-        {
-          "title": "Canara Bank Engagement to the posts of Internal Ombudsman and Chief Digital Officer on Contract Basis Registration From 24-Dec-2026",
-          "link": "https://ibpsreg.ibps.in/cabocdonov26/",
-          "is_pdf": false
-        },
-        {
-          "title": "RCF Recruitment for the post of Officer (Finance) E1 Grade Registration From 24-Dec-2026",
-          "link": "https://ibpsreg.ibps.in/rcffodec26/",
-          "is_pdf": false
-        },
-        {
-          "title": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
-          "link": "https://ibpsreg.ibps.in/rcflocedec26/",
-          "is_pdf": false
-        },
-        {
-          "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
-          "link": "https://ibpsreg.ibps.in/nabrdamdec26/",
-          "is_pdf": false
-        },
-        {
-          "title": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
-          "link": "https://ibpsreg.ibps.in/ippblmay26/",
-          "is_pdf": false
-        },
-        {
-          "title": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
-          "link": "https://ibpsreg.ibps.in/rcflvapdec26/",
-          "is_pdf": false
-        },
-        {
-          "title": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
-          "link": "https://ibpsreg.ibps.in/bomgeooct26/",
-          "is_pdf": false
-        },
-        {
-          "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
-          "link": "https://ibpsreg.ibps.in/crnssbloct26/",
-          "is_pdf": false
-        },
-        {
-          "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
-          "link": "https://ibpsreg.ibps.in/nseclnove26/",
-          "is_pdf": false
-        }
-      ]
+      "status": "blocked_or_error",
+      "note": "HTTPSConnectionPool(host='www.ibps.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: UNEXPECTED_MESSAG",
+      "notices": []
     },
     {
       "id": "sbi",
