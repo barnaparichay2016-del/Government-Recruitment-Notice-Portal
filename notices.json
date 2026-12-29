@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-29 10:03 AM IST",
+  "last_updated": "2026-12-29 08:48 PM IST",
   "total_portals": 12,
-  "total_notices": 84,
+  "total_notices": 72,
   "portals": [
     {
       "id": "wbpsc",
@@ -236,70 +236,9 @@
       "name": "WBSETCL Career",
       "cat": "WB",
       "url": "https://www.wbsetcl.in/career.php",
-      "status": "ok",
-      "note": "",
-      "notices": [
-        {
-          "title": "Circular/Notice",
-          "link": "https://www.wbsetcl.in/investor_cicular.php",
-          "is_pdf": false
-        },
-        {
-          "title": "Notice/Circular",
-          "link": "https://www.wbsetcl.in/open_access_notice_circular.php",
-          "is_pdf": false
-        },
-        {
-          "title": "Detailed Notification",
-          "link": "https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf",
-          "is_pdf": true
-        },
-        {
-          "title": "Click here to apply online",
-          "link": "https://cdn.digialm.com/EForms/configuredHtml/33192/102617/6NAPMxbM4AHVLXvEDl/Index.html",
-          "is_pdf": false
-        },
-        {
-          "title": "Guideline and format for Domicile Certificate",
-          "link": "https://www.wbsetcl.in/career/Domicile Certificate_format_2026_11_23.pdf",
-          "is_pdf": true
-        },
-        {
-          "title": "Format for Scribe",
-          "link": "https://www.wbsetcl.in/career/WBSETCL_Recruitment_Scribe Format_2026_11_23.pdf",
-          "is_pdf": true
-        },
-        {
-          "title": "Detailed Notification",
-          "link": "https://www.wbsetcl.in/career/REC_2026_03_EMPLOYMENT NOTIFICATION.pdf",
-          "is_pdf": true
-        },
-        {
-          "title": "Click here for the Application Format for Chief Medical Officer",
-          "link": "https://www.wbsetcl.in/career/APPLICATION FORM_CMO_ 2026_09.06.2026.pdf",
-          "is_pdf": true
-        },
-        {
-          "title": "Click here for the Application Format for the post of Special Officer (Security)",
-          "link": "https://www.wbsetcl.in/career/APPLICATION FORM_2026 SO(Security).pdf",
-          "is_pdf": true
-        },
-        {
-          "title": "Notice for extension of last date for submission of application",
-          "link": "https://www.wbsetcl.in/career/Notice for extension of last date of application.pdf",
-          "is_pdf": true
-        },
-        {
-          "title": "Detailed Notification",
-          "link": "https://www.wbsetcl.in/career/REC_2026_02_EMPLOYMENT NOTIFICATION_Head IT.pdf",
-          "is_pdf": true
-        },
-        {
-          "title": "Click here for Application Form",
-          "link": "https://www.wbsetcl.in/career/REC_2026_02_Application Form for Head IT.pdf",
-          "is_pdf": true
-        }
-      ]
+      "status": "blocked_or_error",
+      "note": "HTTPSConnectionPool(host='www.wbsetcl.in', port=443): Max retries exceeded with url: /career.php (Caused by ConnectTimeoutError(<HTTPSConnec",
+      "notices": []
     },
     {
       "id": "wbhealth",
