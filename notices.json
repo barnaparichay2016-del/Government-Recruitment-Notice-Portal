@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 08:50 AM IST",
+  "last_updated": "2026-12-31 08:46 PM IST",
   "total_portals": 12,
   "total_notices": 84,
   "portals": [
@@ -417,14 +417,24 @@
           "is_pdf": false
         },
         {
-          "title": "CRP-PO/MTs-XVI",
-          "link": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
-          "is_pdf": true
+          "title": "NABFID Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis) Registration From 31-Dec-2026",
+          "link": "https://ibpsreg.ibps.in/nabsagnov26/",
+          "is_pdf": false
         },
         {
-          "title": "Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
-          "link": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
-          "is_pdf": true
+          "title": "NABFID Recruitment of Officers (Senior Analyst Grade) on Fixed Term Basis (On Contract) Registration From 31-Dec-2026",
+          "link": "https://ibpsreg.ibps.in/naboftnov26/",
+          "is_pdf": false
+        },
+        {
+          "title": "OICL Recruitment of 596 Administrative Officers (Scale-I) Registration From 29-Dec-2026",
+          "link": "https://ibpsreg.ibps.in/oiclaoapr26/",
+          "is_pdf": false
+        },
+        {
+          "title": "UIICL Recruitment of Assistant Registration From 26-Dec-2026",
+          "link": "https://ibpsreg.ibps.in/uiiclajul26/",
+          "is_pdf": false
         },
         {
           "title": "Canara Bank Engagement to the posts of Internal Ombudsman and Chief Digital Officer on Contract Basis Registration From 24-Dec-2026",
@@ -454,16 +464,6 @@
         {
           "title": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
           "link": "https://ibpsreg.ibps.in/rcflvapdec26/",
-          "is_pdf": false
-        },
-        {
-          "title": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
-          "link": "https://ibpsreg.ibps.in/bomgeooct26/",
-          "is_pdf": false
-        },
-        {
-          "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
-          "link": "https://ibpsreg.ibps.in/crnssbloct26/",
           "is_pdf": false
         }
       ]
