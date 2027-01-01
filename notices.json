@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 08:46 PM IST",
+  "last_updated": "2027-01-01 08:48 AM IST",
   "total_portals": 12,
   "total_notices": 84,
   "portals": [
@@ -100,6 +100,11 @@
       "note": "",
       "notices": [
         {
+          "title": "Click here to view the Notice.",
+          "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_TET_2011_2015_31_Dec_2026.pdf",
+          "is_pdf": true
+        },
+        {
           "title": "Click here to view",
           "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Abeyance_2ndSLSTAT2025.pdf",
           "is_pdf": true
@@ -152,11 +157,6 @@
         {
           "title": "Click here to view the Notice",
           "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Schedule_IX-X_2ndSLSTAT2025_27_November_2026.pdf",
-          "is_pdf": true
-        },
-        {
-          "title": "Click here to view",
-          "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Vacancy_Upper79_1stSLSTAT2016_25_November2026.pdf",
           "is_pdf": true
         }
       ]
@@ -407,13 +407,28 @@
       "note": "",
       "notices": [
         {
-          "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
-          "link": "https://www.ibps.in/index.php/management-trainees-xvi/",
-          "is_pdf": false
+          "title": "Advertisement",
+          "link": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
+          "is_pdf": true
         },
         {
-          "title": "Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
-          "link": "https://www.ibps.in/index.php/specialist-officers-xvi/",
+          "title": "Advertisement for Direct Recruitment of Professor & Deputy Manager - AI Application Developer on Regular Basis in IBPS",
+          "link": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Advertisement",
+          "link": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Advertisement for appointment of Executive Secretary to Director & Chief Hindi Officer on Fixed-term Full-time Contract basis",
+          "link": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf",
+          "is_pdf": true
+        },
+        {
+          "title": "Apply Online for Various Posts in IBPS",
+          "link": "https://ibpsreg.ibps.in/ibpsvapdec26/",
           "is_pdf": false
         },
         {
@@ -449,21 +464,6 @@
         {
           "title": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
           "link": "https://ibpsreg.ibps.in/rcflocedec26/",
-          "is_pdf": false
-        },
-        {
-          "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
-          "link": "https://ibpsreg.ibps.in/nabrdamdec26/",
-          "is_pdf": false
-        },
-        {
-          "title": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
-          "link": "https://ibpsreg.ibps.in/ippblmay26/",
-          "is_pdf": false
-        },
-        {
-          "title": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
-          "link": "https://ibpsreg.ibps.in/rcflvapdec26/",
           "is_pdf": false
         }
       ]
